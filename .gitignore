@@ -1,0 +1,9 @@
+# Configuração real do perfil e dados pessoais: nunca no Git
+perfil.yaml
+dados/
+metricas*.csv
+metricas*.json
+nicho.json
+*.local.*
+__pycache__/
+*.pyc
