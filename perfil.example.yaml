@@ -1,0 +1,42 @@
+# Copie para perfil.yaml (local, fora do Git) e preencha com os dados do SEU perfil.
+# Nenhum valor abaixo é padrão da skill: são apenas campos a configurar.
+
+autor:
+  nome: ""                 # nome de quem assina os posts
+  url_perfil: ""           # https://www.linkedin.com/in/seu-perfil
+  headline: ""
+
+empresa:                   # marca associada, se houver
+  nome: ""
+  site: ""
+  url_pagina: ""           # página de empresa, se administrar
+  logo: ""                 # caminho local do logo oficial (arquivo, nunca gerado)
+
+posicionamento:
+  proposta: ""             # o que você faz, para quem
+  publico: ""
+  oferta: ""
+  cta: ""                  # ex.: diagnóstico gratuito, newsletter, contato
+  tom_de_voz: ""
+  pilares: []              # temas recorrentes
+  fontes_de_pauta: []      # blog, academia, bastidores, dores de clientes (anonimizadas)
+
+identidade_visual:
+  paleta: []               # cores base, ex.: ["#0A1F44", "#FFFFFF"]
+  cor_destaque: ""         # cor chamativa de apoio
+  proporcao_destaque: ""   # ex.: "10% — só selo e palavra-chave"
+  tipografia: ""
+  personagens: ""          # mascotes/personagens, se houver (descrição + referência)
+  selos_de_serie: []
+  layouts: "variar posição de headline e personagens entre posts"
+
+rotina:
+  dias: [seg, ter, qua, qui, sex]
+  horario: "11:00"
+  fuso: "America/Sao_Paulo"
+  posts_por_ciclo: 5
+
+autonomia:
+  aprovar_antes_de_publicar: true
+  aprovar_antes_de_responder: true
+  aprovar_antes_de_conectar: true
