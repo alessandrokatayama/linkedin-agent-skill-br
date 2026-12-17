@@ -11,10 +11,14 @@ import sys
 
 BAIT = [
     r"comente\s+(sim|eu quero|quero|aqui|\w{1,12})\s+(para|pra|e receba)",
+    r"coment[ae]\s+.{0,30}?\bpara\s+(receber|ganhar|baixar)\b",
+    r"digite\s+[\"'“]?\w+[\"'”]?\s+(nos\s+coment[áa]rios|aqui|abaixo)",
     r"responda\s+(s[oó]\s+)?(a\s+)?letra",
+    r"responda\s+(s[oó]\s+)?[a-d](\s*,\s*[a-d])*\s+ou\s+[a-d]\b",
     r"comente\s+[\"'“]?\w+[\"'”]?\s+para\s+receber",
-    r"curta\s+e\s+compartilhe\s+para",
+    r"curt[ae]\s+e\s+compartilh[ae]\s+para",
     r"marque\s+\d+\s+amigos",
+    r"compartilhe\s+(para|pra)\s+(ganhar|receber|concorrer)",
 ]
 NUMERO_SEM_FONTE = re.compile(
     r"(\d+([.,]\d+)?\s*%|\d+([.,]\d+)?\s*x\b|R\$\s*\d)", re.IGNORECASE)

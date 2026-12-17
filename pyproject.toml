@@ -1,0 +1,16 @@
+[project]
+name = "linkedin-agent-skill-br"
+# Fonte única de verdade da versão. plugin.json e CHANGELOG.md devem
+# acompanhar este valor (há teste que confere a consistência).
+version = "0.2.0"
+description = "Skill de agente para gerenciar LinkedIn (perfil configurável): pesquisa de nicho, conteúdo, cores, engajamento, comentários, agendamento e métricas, com aprovação humana."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+# Só para compor o logo na arte (scripts/arte.py); o resto é stdlib.
+arte = ["Pillow"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
