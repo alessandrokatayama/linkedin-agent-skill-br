@@ -58,7 +58,12 @@ def carregar(caminho):
         linhas = list(csv.DictReader(f))
     for linha in linhas:
         for c in CAMPOS[4:]:
-            linha[c] = int(linha[c]) if linha.get(c) not in ("", None) else None
+            valor = linha.get(c)
+            if valor in ("", None):
+                linha[c] = None
+            else:
+                # Aceita "1200" e "1200.0" (exportações variam).
+                linha[c] = int(float(str(valor).replace(",", ".")))
     return linhas
 
 

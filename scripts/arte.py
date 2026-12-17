@@ -13,14 +13,20 @@ POSICOES = ("inferior-direita", "inferior-esquerda",
 
 def compor_logo(arte, logo, saida, posicao="inferior-direita", escala=0.28,
                 margem=0.04):
+    # Valida os parâmetros antes de exigir o Pillow: erro de uso deve
+    # aparecer mesmo sem a dependência instalada.
+    if posicao not in POSICOES:
+        raise ValueError(f"posição inválida: {posicao} (use {POSICOES})")
+    if not 0 < escala <= 1:
+        raise ValueError(f"escala inválida: {escala} (use 0 < escala <= 1)")
+    if not 0 <= margem < 0.5:
+        raise ValueError(f"margem inválida: {margem} (use 0 <= margem < 0.5)")
     try:
         from PIL import Image
     except ImportError as e:
         raise RuntimeError(
             "Pillow (PIL) não instalado: instale com 'pip install Pillow' "
             "ou componha o logo manualmente. Não gere o logo como texto.") from e
-    if posicao not in POSICOES:
-        raise ValueError(f"posição inválida: {posicao} (use {POSICOES})")
     base = Image.open(arte).convert("RGBA")
     marca = Image.open(logo).convert("RGBA")
     largura = max(1, int(base.width * escala))

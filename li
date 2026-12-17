@@ -1,0 +1,6 @@
+#!/bin/sh
+# li: atalho para o li.py (Mac e Linux). Rode o instalar.sh uma vez
+# para usar de qualquer pasta. Se o bit executável se perder no
+# download/push, restaure com: chmod +x li instalar.sh
+AQUI="$(python3 -c 'import os,sys; print(os.path.dirname(os.path.realpath(sys.argv[1])))' "$0")"
+exec python3 "$AQUI/li.py" "$@"
